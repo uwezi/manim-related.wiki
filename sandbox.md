@@ -6,4 +6,4 @@ https://github.com/uwezi/manim-related/assets/8582807/1592be20-add7-4ae9-aa78-c0
 
 ![turtle_1f422](https://github.com/uwezi/manim-related/assets/8582807/1a0d57c1-d633-4fa0-995c-b51591da935f)
 
-![Another video](/media/videos/CreateScene.mp4)
+![Another video](media/videos/CreateScene.mp4)
